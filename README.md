@@ -95,7 +95,7 @@ $$S_{i+1} = \text{HMAC-SHA256}(S_i, \text{serialize}(c_{i+1}))$$
 ## 5. Quickstart & Installation
 
 ```bash
-pip install agent-zero-trust
+pip install "git+https://github.com/devsoniclk/agent-zero-trust.git"
 ```
 
 ### 5.1 CLI Usage
